@@ -20,7 +20,7 @@
 
 | Lỗi | Dòng mã gây lỗi | Hậu quả (ở bề rộng nào, thấy gì) | Cách sửa |
 |---|---|---|---|
-| 1 | | | |
+| 1 |ddassadsad | | |
 | 2 | | | |
 | 3 | | | |
 
